@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1416">
 <title>Alexis Fischer, PhD</title>
 <meta name="description" content="Alexis Fischer, PhD, leads data-driven strategy, programs, and partnerships for healthier lakes and watersheds, specializing in harmful algal blooms and nutrient pollution.">
 <meta property="og:title" content="Alexis Fischer, PhD">
@@ -21,7 +22,7 @@
    COLOUR deep ocean teal band, white body, teal links, sea-glass tint
    TYPE Source Serif 4 600 for the name and headings + Public Sans text
    LAYOUT one left-aligned reading column; photo beside the name, stacked on phones */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1416);--ink:light-dark(#152226,#e5eeef);--muted:light-dark(#56686d,#9fb2b6);--line:light-dark(#e1e8e9,#223236);--link:light-dark(#0b6170,#86d3de);--deep:light-dark(#0a2c38,#061a21);--glass:light-dark(#eef6f6,#0f2026)}
+:root{color-scheme:dark;--bg:light-dark(#ffffff,#0c1416);--ink:light-dark(#152226,#e5eeef);--muted:light-dark(#56686d,#9fb2b6);--line:light-dark(#e1e8e9,#223236);--link:light-dark(#0b6170,#86d3de);--deep:light-dark(#0a2c38,#061a21);--glass:light-dark(#eef6f6,#0f2026)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Public Sans",system-ui,sans-serif;overflow-x:clip}
@@ -39,13 +40,28 @@ section{padding-top:44px;margin-top:44px;border-top:1px solid var(--line)}
 <body>
 
 <style>
-.top{background:linear-gradient(180deg,#0e4a5a 0%,var(--deep) 100%);color:#fff}
-.head{max-width:760px;margin:0 auto;padding:clamp(48px,8vw,96px) max(5vw,20px) clamp(40px,6vw,64px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:32px;align-items:center}
+.top{background:linear-gradient(180deg,rgba(4,18,26,.30),rgba(4,18,26,.62)),url(photos/hero-bioluminescence.jpg) 50% 55%/cover,#06161d;color:#fff}
+.head h1,.head p{text-shadow:0 1px 14px rgba(0,0,0,.5)}
+.head{max-width:760px;margin:0 auto;padding:clamp(72px,11vw,140px) max(5vw,20px) clamp(56px,8vw,96px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:32px;align-items:center}
 .head img{width:176px;height:176px;border-radius:50%;object-fit:cover;display:block;border:4px solid rgba(255,255,255,.85)}
 .head h1{font-size:clamp(36px,5.4vw,48px)}
 .head p{margin:10px 0 0;color:#cfe6ea;font-size:18px}
 @media(max-width:560px){.head{grid-template-columns:minmax(0,1fr);gap:20px}.head img{width:132px;height:132px}}
+.jump{display:flex;flex-wrap:wrap;gap:6px 22px;margin:18px 0 0;padding:0;list-style:none;font-size:15px;letter-spacing:.01em}
+.jump a{color:#fff;text-decoration:none;opacity:.88;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:1px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.jump a:hover{opacity:1;border-bottom-color:#fff}
+@media(max-width:560px){.jump{gap:6px 16px}}
+html{scroll-behavior:smooth}h2{scroll-margin-top:24px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 main>section:first-child{border-top:0;margin-top:0}
+.field+section{border-top:0}
+.cv{list-style:none;margin:0;padding:0}
+.sub{font:600 17px/1.3 "Public Sans",system-ui,sans-serif;margin:28px 0 4px}
+.cv li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.cv li:last-child{border-bottom:0}
+.cv .y{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cv .src{display:block;color:var(--muted);font-size:15px}
+@media(max-width:520px){.cv li{grid-template-columns:minmax(0,1fr);gap:2px}}
 </style>
 <div class="top">
 <header class="head">
@@ -53,6 +69,7 @@ main>section:first-child{border-top:0;margin-top:0}
   <div>
     <h1>Alexis Fischer, PhD</h1>
     <p>Water Quality Scientist and Regional Manager, Western U.S.<br>EutroPHIX, SEPRO Scientific</p>
+    <nav aria-label="On this page"><ul class="jump"><li><a href="#background">Background</a></li><li><a href="#pubs">Publications</a></li><li><a href="#media">Media</a></li><li><a href="#contact">Contact</a></li></ul></nav>
   </div>
 </header>
 </div>
@@ -61,9 +78,8 @@ main>section:first-child{border-top:0;margin-top:0}
 <section aria-labelledby="about">
   <h2 id="about">About</h2>
   <p class="lead">I lead data-driven strategy, programs, and partnerships for healthier lakes and watersheds, specializing in harmful algal blooms, nutrient pollution, and water quality management. With 15 years of experience in limnology and oceanography, I combine advanced sensing technologies, satellite and in situ observations, and applied ecology to solve complex aquatic ecosystem challenges. Harmful algal blooms have been the through line of my career, first in the ocean and now mostly in lakes and reservoirs.</p>
-  <p>With EutroPHIX, I manage large-scale lake and reservoir water quality restoration projects across the western U.S., partnering with public agencies, utilities, and consultants to design monitoring networks, interpret real-time data, diagnose ecosystem health, and guide management decisions. I also work with Tribal governments and legislators to secure funding and move restoration from pilot demonstrations to full implementation. My work bridges science and implementation, translating high-resolution data streams into clear, actionable strategies.</p>
-  <p>Previously, as an Associate Scientist at NOAA, I supervised junior scientists and designed and executed autonomous sensor field programs and applied machine-learning tools to reveal key drivers of marine harmful algal blooms. Before that, I researched phytoplankton bloom dynamics in Cape Cod National Seashore, Monterey Bay, and the Arctic. I hold a PhD from the Massachusetts Institute of Technology and completed postdoctoral research at UC Santa Cruz and the Woods Hole Oceanographic Institution.</p>
-  <p>I'm motivated by building tools, systems, and partnerships that bring high-resolution environmental data into real-world decision-making. I have been fascinated with the alien-ness of aquatic life since I was a kid, and I still try to get out into nature as much as possible, usually surfing or hiking.</p>
+  <p>With EutroPHIX, I manage large-scale water quality restoration projects in drinking water and recreational lakes and reservoirs across the western U.S. and direct the staff who carry them out. I work with public agencies, utilities, and consultants to design monitoring networks, interpret real-time data, diagnose ecosystem health, and guide management decisions. I also build partnerships with municipalities, water districts, and Tribal governments to move restoration from concept to full implementation.</p>
+  <p>My work bridges science and practice, translating high-resolution data streams into clear, actionable strategies. I'm motivated by building tools, systems, and collaborations that bring environmental data into real-world decision-making.</p>
 </section>
 
 <style>
@@ -81,22 +97,28 @@ main>section:first-child{border-top:0;margin-top:0}
   <h2 id="fieldwork">On the water</h2>
   <div class="gal">
     <div class="row">
-      <figure style="--r:1.500"><img src="photos/willard-launch-partners.jpg" alt="Alexis Fischer with state officials and partners at the Willard Peak Pond demonstration project launch" loading="lazy"><figcaption>With state and local partners launching a water quality demonstration project, Willard Peak Pond, UT, 2026</figcaption></figure>
-      <figure style="--r:1.334"><img src="photos/willard-tv-interview.jpg" alt="Alexis Fischer being interviewed by a television news crew beside a lake" loading="lazy"><figcaption>Talking with the press at the Willard Peak Pond demonstration project launch, UT, 2026</figcaption></figure>
+      <figure style="--r:1.500"><img src="photos/willard-launch-partners.jpg" alt="Alexis Fischer with state officials and partners at the Willard Peak Pond demonstration project launch" loading="lazy"><figcaption>Demonstration project launch with state and local partners, UT, 2026</figcaption></figure>
+      <figure style="--r:1.334"><img src="photos/willard-tv-interview.jpg" alt="Alexis Fischer being interviewed by a television news crew beside a lake" loading="lazy"><figcaption>Talking with the press, Willard Peak Pond, UT, 2026</figcaption></figure>
       <figure style="--r:1.386"><img src="photos/discovery-bay-briefing.jpg" alt="Alexis Fischer briefing a group of partners on a dock" loading="lazy"><figcaption>Briefing partners on a site visit, CA, 2026</figcaption></figure>
     </div>
     <div class="row">
-      <figure style="--r:0.567"><img src="photos/clear-lake-dredge.jpg" alt="Alexis Fischer lowering a sediment dredge over the side of a boat on Clear Lake" loading="lazy"><figcaption>Sediment sampling, Clear Lake, CA, 2026</figcaption></figure>
+      <figure style="--r:0.630"><img src="photos/clear-lake-dredge.jpg" alt="Alexis Fischer lowering a sediment dredge over the side of a boat on Clear Lake" loading="lazy"><figcaption>Sediment sampling, Clear Lake, CA, 2026</figcaption></figure>
       <figure style="--r:0.750"><img src="photos/willard-peak-pond.jpg" alt="Alexis Fischer and a colleague with an autonomous nutrient monitoring buoy at Willard Peak Pond" loading="lazy"><figcaption>Launching the first NuLAB nutrient monitoring buoy, UT, 2026</figcaption></figure>
-      <figure style="--r:1.029"><img src="photos/ucsc-ifcb.jpg" alt="Alexis Fischer working on an Imaging FlowCytobot in a lab" loading="lazy"><figcaption>Working on an Imaging FlowCytobot, a robotic microscope that photographs phytoplankton, UC Santa Cruz, 2019</figcaption></figure>
+      <figure style="--r:1.029"><img src="photos/ucsc-ifcb.jpg" alt="Alexis Fischer preparing an Imaging FlowCytobot in a lab" loading="lazy"><figcaption>Preparing an Imaging FlowCytobot for deployment in Monterey Bay, CA, with UC Santa Cruz, 2019</figcaption></figure>
     </div>
     <div class="row">
-      <figure style="--r:0.750"><img src="photos/budd-inlet-ifcb-assembly.jpg" alt="Alexis Fischer and a colleague assembling an Imaging FlowCytobot for deployment" loading="lazy"><figcaption>Preparing an Imaging FlowCytobot for deployment in Puget Sound, WA, with NOAA, 2021</figcaption></figure>
+      <figure style="--r:0.750"><img src="photos/budd-inlet-ifcb-assembly.jpg" alt="Alexis Fischer and a colleague deploying an Imaging FlowCytobot" loading="lazy"><figcaption>Deploying an Imaging FlowCytobot in Puget Sound, WA, with NOAA, 2021</figcaption></figure>
       <figure style="--r:1.050"><img src="photos/greenland-sediment-core.jpg" alt="Alexis Fischer and the science crew recovering a sediment core over the side of the R/V Maria S. Merian" loading="lazy"><figcaption>Recovering a sediment core aboard the R/V Maria S. Merian, western Greenland, 2017</figcaption></figure>
-      <figure style="--r:1.174"><img src="photos/nauset-sediment-traps.jpg" alt="Alexis Fischer hauling a sediment trap array onto a small boat" loading="lazy"><figcaption>Recovering sediment traps, Nauset Marsh, Cape Cod, MA, 2013</figcaption></figure>
+      <figure style="--r:1.174"><img src="photos/nauset-sediment-traps.jpg" alt="Alexis Fischer deploying a sediment trap array from a small boat" loading="lazy"><figcaption>Deploying sediment traps, Nauset Marsh, Cape Cod, MA, 2013</figcaption></figure>
     </div>
   </div>
   </div>
+</section>
+
+<section aria-labelledby="background">
+  <h2 id="background">Background</h2>
+  <p>I have been fascinated by the alien-ness of aquatic life since I was a kid, and that curiosity led me to a PhD at the Massachusetts Institute of Technology and postdoctoral research at UC Santa Cruz and the Woods Hole Oceanographic Institution. My research on phytoplankton blooms has taken me from coastal New England and the U.S. West Coast to the Arctic.</p>
+  <p>From 2018 to 2024, first at UC Santa Cruz and then as an Associate Scientist at NOAA, I designed and led autonomous sensor field programs with the <a href="https://www2.whoi.edu/staff/hsosik/ifcb/">Imaging FlowCytobot</a> in Monterey Bay, San Francisco Bay, and Puget Sound. This automated underwater microscope photographs phytoplankton, and I built machine-learning classifiers to identify the species in its images. That work helped reveal key drivers of harmful algal blooms and gave me a lasting enthusiasm for cutting-edge monitoring technology. I carry that into my work today, using high-resolution data from in situ sensors and satellites to understand how lakes and reservoirs respond to restoration actions.</p>
 </section>
 
 <style>
@@ -105,6 +127,7 @@ main>section:first-child{border-top:0;margin-top:0}
 .list li:last-child{border-bottom:0}
 .list .y{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
 .list .src{display:block;color:var(--muted);font-size:15px}
+.list .src b{color:var(--ink);font-weight:600}
 .more{margin:14px 0 0;font-size:16px}
 </style>
 <section aria-labelledby="pubs">
@@ -125,28 +148,30 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 </style>
 <section aria-labelledby="contact">
   <h2 id="contact">Contact</h2>
+  <p>Based in Santa Cruz, CA.</p>
+  <p>Students interested in water quality careers are welcome to reach out.</p>
   <p><a href="mailto:alexis.d.fischer@gmail.com">alexis.d.fischer@gmail.com</a></p>
   <ul class="links">
     <li><a href="https://www.linkedin.com/in/alexis-dal-fischer/">LinkedIn</a></li>
     <li><a href="https://scholar.google.com/citations?user=1VrSNXUAAAAJ&amp;hl=en">Google Scholar</a></li>
-    <li><a href="https://github.com/alexisfischer/ifcb-data-science">GitHub</a></li>
+    <li><a href="https://github.com/alexisfischer/ifcb-data-science">IFCB code (GitHub)</a></li>
     <li><a href="https://www.seproscientific.com/solutions/eutrophix">EutroPHIX</a></li>
   </ul>
 </section>
 
-<footer>Alexis Fischer, PhD</footer>
+<footer>&copy; 2026 Alexis Fischer</footer>
 </main>
 
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pubs=[
- ["2026","Drivers of Dinophysis spp. blooms in Puget Sound: Refining early warning indicators for shellfish safety","Harmful Algae, in revision",""],
- ["2024","Nutrient limitation dampens the response of a harmful algae to a marine heatwave in an upwelling system","Limnology & Oceanography","https://doi.org/10.1002/lno.12604"],
- ["2022","Growing degree-day measurement of cyst germination rates in the toxic dinoflagellate Alexandrium catenella","Applied and Environmental Microbiology","https://doi.org/10.1128/aem.02518-21"],
- ["2021","Evidence for massive and recurrent toxic blooms of Alexandrium catenella in the Alaskan Arctic","PNAS","https://doi.org/10.1073/pnas.2107387118"],
- ["2020","Return of the “age of dinoflagellates” in Monterey Bay","Limnology & Oceanography","https://doi.org/10.1002/lno.11443"],
- ["2020","Cyst-forming dinoflagellates in a warming climate","Harmful Algae","https://doi.org/10.1016/j.hal.2019.101728"]
+ ["2026","Drivers of Dinophysis spp. blooms in Puget Sound: Refining early warning indicators for shellfish safety","Harmful Algae, in revision","","A. D. Fischer et al."],
+ ["2024","Nutrient limitation dampens the response of a harmful algae to a marine heatwave in an upwelling system","Limnology & Oceanography","https://doi.org/10.1002/lno.12604","A. D. Fischer, E. Houliez, B. D. Bill, et al."],
+ ["2022","Growing degree-day measurement of cyst germination rates in the toxic dinoflagellate Alexandrium catenella","Applied and Environmental Microbiology","https://doi.org/10.1128/aem.02518-21","A. D. Fischer, M. L. Brosnahan"],
+ ["2021","Evidence for massive and recurrent toxic blooms of Alexandrium catenella in the Alaskan Arctic","PNAS","https://doi.org/10.1073/pnas.2107387118","D. M. Anderson, E. Fachon, R. S. Pickart, P. Lin, A. D. Fischer, et al."],
+ ["2020","Return of the “age of dinoflagellates” in Monterey Bay","Limnology & Oceanography","https://doi.org/10.1002/lno.11443","A. D. Fischer, A. McGaraghan, K. Hayashi, R. M. Kudela"],
+ ["2020","Cyst-forming dinoflagellates in a warming climate","Harmful Algae","https://doi.org/10.1016/j.hal.2019.101728","M. L. Brosnahan, A. D. Fischer (co-first authors), et al."]
 ];
 const media=[
  ["2026","Scientists test new treatment to tackle harmful algae blooms in Clear Lake","The Press Democrat","https://www.pressdemocrat.com/2026/04/24/scientists-test-new-treatment-to-tackle-harmful-algae-blooms-in-clear-lake/"],
@@ -159,7 +184,8 @@ const media=[
  ["2018","Under Santa Cruz Wharf, a robot watches for algal blooms","Santa Cruz Sentinel","https://www.santacruzsentinel.com/2018/11/30/under-santa-cruz-wharf-a-robot-watches-for-algal-blooms/"]
 ];
 const sp=t=>esc(t).replace(/(Dinophysis|Alexandrium catenella)/g,"<i>$1</i>");
-const row=([y,t,s,u])=>`<li><span class="y">${esc(y)}</span><span>${u?`<a href="${esc(u)}">${sp(t)}</a>`:sp(t)}<span class="src">${esc(s)}</span></span></li>`;
+const au=a=>a?`<span class="src">${esc(a).replace("A. D. Fischer","<b>A. D. Fischer</b>")}</span>`:"";
+const row=([y,t,s,u,a])=>`<li><span class="y">${esc(y)}</span><span>${u?`<a href="${esc(u)}">${sp(t)}</a>`:sp(t)}${au(a)}<span class="src">${esc(s)}</span></span></li>`;
 document.getElementById("pl").innerHTML=pubs.map(row).join("");
 document.getElementById("ml").innerHTML=media.map(row).join("");
 }

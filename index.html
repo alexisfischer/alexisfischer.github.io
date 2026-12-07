@@ -149,9 +149,8 @@ footer{margin-top:56px;color:var(--muted);font-size:14px}
 <section aria-labelledby="contact">
   <h2 id="contact">Contact</h2>
   <p>Based in Santa Cruz, CA.</p>
-  <p>Students interested in water quality careers are welcome to reach out.</p>
-  <p><a href="mailto:alexis.d.fischer@gmail.com">alexis.d.fischer@gmail.com</a></p>
   <ul class="links">
+    <li><a id="em" href="#contact">Email</a></li>
     <li><a href="https://www.linkedin.com/in/alexis-dal-fischer/">LinkedIn</a></li>
     <li><a href="https://scholar.google.com/citations?user=1VrSNXUAAAAJ&amp;hl=en">Google Scholar</a></li>
     <li><a href="https://github.com/alexisfischer/ifcb-data-science">IFCB code (GitHub)</a></li>
@@ -188,6 +187,8 @@ const au=a=>a?`<span class="src">${esc(a).replace("A. D. Fischer","<b>A. D. Fisc
 const row=([y,t,s,u,a])=>`<li><span class="y">${esc(y)}</span><span>${u?`<a href="${esc(u)}">${sp(t)}</a>`:sp(t)}${au(a)}<span class="src">${esc(s)}</span></span></li>`;
 document.getElementById("pl").innerHTML=pubs.map(row).join("");
 document.getElementById("ml").innerHTML=media.map(row).join("");
+const em=document.getElementById("em");
+em.addEventListener("click",e=>{e.preventDefault();const r=s=>s.split("").reverse().join("");location.href="mai"+"lto:"+r("rehcsif.d.sixela")+String.fromCharCode(64)+r("moc.liamg");});
 }
 </script>
 </body>
